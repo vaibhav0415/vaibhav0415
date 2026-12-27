@@ -46,28 +46,30 @@ public class Vaibhav {
 
 ## 🧭 What I Work On
 
-<table>
+<div align="center">
+<table align="center">
   <tr>
-    <td width="33%" valign="top" align="center">
+    <td width="300" valign="top" align="center">
       <h3>⚙️ Backend & Cloud</h3>
       Go · Java · Node.js<br/>
       REST APIs · AWS Lambda<br/>
       API Gateway · DynamoDB
     </td>
-    <td width="33%" valign="top" align="center">
+    <td width="300" valign="top" align="center">
       <h3>🎨 Frontend</h3>
       Angular · React<br/>
       TypeScript · Tailwind CSS<br/>
       Vite
     </td>
-    <td width="33%" valign="top" align="center">
-      <h3>📊 Data & ML Foundations</h3>
+    <td width="300" valign="top" align="center">
+      <h3>📊 Data & ML</h3>
       Python · Pandas · NumPy<br/>
       scikit-learn · SQL<br/>
       Jupyter notebooks
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
@@ -189,33 +191,24 @@ Structured learning through **Coursera** and **GeeksforGeeks** programs, mostly 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vaibhav0415&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav0415&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" alt="most used languages"/>
+  <img height="170" src="https://github-readme-stats-nu-rouge-19.vercel.app/api?username=vaibhav0415&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=vaibhav0415&theme=tokyonight&hide_border=true" alt="streak"/>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav0415&theme=tokyo-night&hide_border=true&area=true" alt="activity graph"/>
 </div>
-
-> The language chart only counts code in my public repos, so it will shift as I add more Go, Java and Python.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certifications
 
 <div align="center">
   <a href="https://leetcode.com/vaibhav_0415"><img src="https://img.shields.io/badge/LeetCode-500%2B%20problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2025-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Coursera-Machine%20Learning-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GeeksforGeeks-ML%20%26%20Data%20Science-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+  <a href="https://drive.google.com/file/d/1mwBbyitLdi4oxTNMP_Rl74tUH4ZC4V7I/view"><img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2025-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/></a>
+  <a href="https://www.coursera.org/account/accomplishments/specialization/FS10MELKWAZE"><img src="https://img.shields.io/badge/Coursera-Machine%20Learning-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/></a>
+  <a href="https://www.geeksforgeeks.org/certificate/ed50241a7401cda881f191f9b073d272"><img src="https://img.shields.io/badge/GeeksforGeeks-ML%20%26%20Data%20Science-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
+  <br/>
+  <sub>Click any badge to view the certificate or profile</sub>
 </div>
 
-- 🥇 **500+** problems solved on LeetCode
-- 🎓 Selected for **Amazon ML Summer School 2025**
-- 📜 **Machine Learning** certified (Coursera) · **Complete ML & Data Science** (GeeksforGeeks)
-- 💼 Graduate Trainee Engineer at **Siemens Technology and Services**
-
----
 
 ## 🐍 Contribution Snake
 
